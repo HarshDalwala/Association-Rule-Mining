@@ -32,7 +32,7 @@ with st.sidebar:
     st.caption("Market Basket Analysis")
 
 # -------------------- DATA LOADING --------------------
-DEFAULT_PATH = r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 10 - Associative rule mining streamlit app\Groceries_dataset.csv"
+DEFAULT_PATH = r"Groceries_dataset.csv"
 
 @st.cache_data(show_spinner=False)
 def read_csv_bytes(file_bytes):
